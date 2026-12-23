@@ -6,6 +6,8 @@ A fast download manager for macOS and Linux, by Softxel. Windows is coming.
 
 > **EDM is in beta.** Version 0.9.0 is for testing. Please [tell us](../../issues) what breaks.
 
+![EDM's main window: active, paused and completed downloads, with the speed graph and the details of the selected file](screenshots/main.png)
+
 ## What it does
 
 - Downloads a file over several connections at once, and finds the best number by itself.
@@ -16,6 +18,18 @@ A fast download manager for macOS and Linux, by Softxel. Windows is coming.
 - Updates itself.
 
 EDM does not remove DRM. Netflix, Spotify and similar protected services do not work. Download only what you have the right to save.
+
+## Screenshots
+
+**Add a download:** paste a link, and EDM finds its name, size and type.
+
+![The Add download window with a link and the file EDM found](screenshots/add.png)
+
+| Progress | Done |
+| --- | --- |
+| ![The progress window with speed, time left, live graph and downloaded parts](screenshots/progress.png) | ![The Download complete window with Open and Show in Finder](screenshots/complete.png) |
+
+The pictures show the Mac app. The Linux app has the same layout.
 
 ## Free, with paid extras later
 
