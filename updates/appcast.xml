@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>EDM</title>
+    <sparkle:bundleIdentifier>com.softxel.edm</sparkle:bundleIdentifier>
+    <item>
+      <title>EDM 0.9.0</title>
+      <link>https://github.com/engwaqas/edm-releases/releases/tag/v0.9.0</link>
+      <sparkle:version>0.9.0</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/engwaqas/edm-releases/releases/tag/v0.9.0</sparkle:fullReleaseNotesLink>
+      <pubDate>Wed, 23 Dec 2026 13:46:49 +0000</pubDate>
+      <description sparkle:format="plain-text">The first public beta of EDM. It is free, and it is for testing: please [report what breaks](https://github.com/engwaqas/edm-releases/issues).
+
+**What works**
+- Fast downloads over several connections, with pause and resume, also after a restart.
+- Video and audio from many sites, playlists, and live stream recording.
+- Sending downloads from Chrome, Edge, Brave and Vivaldi to EDM, with the extension.
+- Updates inside the app from now on.
+
+**Which file**
+- **Mac** (macOS 13 or later): `EDM-0.9.0.dmg`
+- **Ubuntu, Debian:** `EDM_0.9.0_amd64.deb` (ARM: `_arm64.deb`)
+- **Fedora:** `EDM-0.9.0-1.x86_64.rpm` (ARM: `.aarch64.rpm`)
+- **Other Linux:** `EDM_0.9.0_amd64.AppImage` (ARM: `_aarch64.AppImage`)
+- **Browser extension, for testers:** `edm-extension-chrome.zip`
+
+Install steps are in the [README](https://github.com/engwaqas/edm-releases#install).
+
+**Good to know**
+- **Mac:** this beta is not signed with an Apple Developer ID yet. The first time, open it from **System Settings › Privacy &amp; Security › Open Anyway**.
+- **Extension:** it is installed by hand with "Load unpacked" until it is in the stores. Firefox and Safari are not ready yet.
+- **Windows** is not ready yet.
+- Some video sites may ask for a sign-in or a bot check; EDM then says so and cannot continue.
+- DRM-protected services such as Netflix do not work, by design.
+
+By using EDM you accept the [license](https://github.com/engwaqas/edm-releases/blob/main/LICENSE). See also the [privacy policy](https://github.com/engwaqas/edm-releases/blob/main/PRIVACY.md).</description>
+      <enclosure url="https://github.com/engwaqas/edm-releases/releases/download/v0.9.0/EDM-0.9.0.dmg" length="8060887" type="application/octet-stream" sparkle:edSignature="edWPq+AdWjHlE0hT93EikqdN1bMQco5JqcEsLUiPU9QSJJvu9t5+/DN67Yny0fKLIajH0uaTsplHJS712sSVCg=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 1tbuWAl1V31dRC9buMYm+Pl91exmfHOmNwLwh1wu8WXdv9g9ZLh0RqELW6FaN2RIfOZiCLZlS5DHlZb9gDurCg==
+length: 2896
+-->
