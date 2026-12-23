@@ -1,0 +1,62 @@
+EDM (Express Download Manager) - Software License
+Copyright (c) 2026 Softxel. All rights reserved.
+Version 1, 23 December 2026
+
+EDM is proprietary software with a free edition ("freemium"). It is not open
+source. By installing or using EDM, or its browser extension, you accept these
+terms. If you do not accept them, do not use EDM.
+
+1. What you may do
+   - Install and use the free edition on any number of your own devices, at
+     home or at work, at no charge.
+   - Share the link to the official download page.
+
+2. Free and paid features
+   Softxel may offer extra features for payment. They are not needed for the
+   free edition, and nothing is charged without your clear agreement. Paid
+   features may come with their own terms, shown before you buy. Softxel may
+   change which features later versions offer for free.
+
+3. What you may not do
+   - Sell, rent or sublicense EDM, or publish changed copies of it.
+   - Offer EDM for download elsewhere without Softxel's written permission.
+   - Reverse engineer EDM, except where the law allows it regardless of
+     these terms.
+   - Remove or bypass license checks, notices or update signatures.
+   - Use the EDM or Softxel names or logos as your own.
+
+4. Your downloads
+   You are responsible for what you download. Download only what you have the
+   right to save, and follow the law and the terms of the sites you use. EDM
+   does not remove DRM (copy protection).
+
+5. Updates
+   EDM can look for, download and install new versions of itself. You can turn
+   automatic updates off in Settings.
+
+6. Other people's software
+   EDM contains open-source parts under their own licenses, listed in the
+   THIRD-PARTY-NOTICES.txt file inside each package. On first use EDM also
+   downloads yt-dlp, Deno and FFmpeg from their publishers. They are separate
+   programs under their own licenses. These terms do not limit any right those
+   licenses give you.
+
+7. Beta versions
+   Versions below 1.0 are test versions. They may have faults. Keep copies of
+   files that matter to you.
+
+8. No warranty
+   EDM is provided "as is", without warranty of any kind, as far as the law
+   allows.
+
+9. Liability
+   As far as the law allows, Softxel is not liable for indirect or
+   consequential loss, or for lost data or profits, arising from the use of
+   EDM. Nothing here limits rights or liability that the law does not allow to
+   be limited.
+
+10. Ending
+   You may stop at any time by removing EDM. Your permission to use EDM ends if
+   you break these terms.
+
+Questions: https://github.com/engwaqas/edm-releases/issues
